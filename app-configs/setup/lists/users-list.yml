@@ -1,0 +1,27 @@
+title: noerd_label_users
+newLabel: noerd_label_new_user
+component: user-detail
+disableSearch: false
+redirectAction: ''
+description: ''
+columns:
+  - field: email
+    label: noerd_label_email
+    width: 8
+  - field: name
+    label: noerd_label_name
+    width: 8
+  - field: roles_for_tenant
+    label: noerd_label_profile_roles
+    width: 6
+    type: badge_with_text
+  - field: last_login_at
+    label: noerd_label_last_login_at
+    width: 5
+  - field: action
+    width: 3
+    actions:
+      - label: noerd_label_login_as_user
+        heroicon: user
+        action: loginAsUser
+        confirm: noerd_label_confirm_login_as_user
